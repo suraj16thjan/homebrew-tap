@@ -1,8 +1,8 @@
 class Ssmtui < Formula
   desc "Terminal UI for AWS SSM Parameter Store"
   homepage "https://github.com/suraj16thjan/ssmtui"
-  url "https://github.com/suraj16thjan/ssmtui/archive/refs/tags/v1.0.3.tar.gz"
-  sha256 "5de6211945e7bda1063469ba561da6d4510c591f48d31d33c4112ee58f348be6"
+  url "https://github.com/suraj16thjan/ssmtui/archive/refs/tags/v1.0.4.tar.gz"
+  sha256 "238698c07ec4e2a910386844d32bce8cf1ced71a85b1f90730d1e067953169c1"
   license "MIT"
 
   depends_on "rust" => :build
